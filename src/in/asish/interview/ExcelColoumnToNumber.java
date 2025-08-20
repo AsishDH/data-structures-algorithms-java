@@ -23,7 +23,5 @@ public class ExcelColoumnToNumber {
             }
             return result;
     }
-    public static void isPrime(int n){
-        
-    }
+
 }
